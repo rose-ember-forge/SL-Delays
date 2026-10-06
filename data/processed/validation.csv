@@ -1,0 +1,11 @@
+model,mae_s,questions
+Timetable,297.52700821794485,457657
+Persistence,136.79175452358425,457657
+SL live prediction,133.79863959253328,457657
+History only,135.9902434854522,457657
+"History only, without previous vehicle",144.03776684763517,457657
+"History only, without weather",134.96933185126116,457657
+SL + history,102.05727071949676,457657
+"SL + history, without previous vehicle",103.78798968338288,457657
+"SL + history, without weather",101.53470648639606,457657
+"SL + history, trained on observed questions",143.76121013934306,457657

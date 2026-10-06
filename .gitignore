@@ -1,0 +1,15 @@
+# API key
+.env
+
+# Raw downloads can be rebuilt with `python -m sldelays.ingest`
+data/raw/
+data/interim/
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.claude/
+.DS_Store

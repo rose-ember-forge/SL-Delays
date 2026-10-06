@@ -1,0 +1,273 @@
+model,feature,gain,month
+History only,origin_delay_s,4146038.804092407,2026-02-01
+History only,delay_trend_s,196286.76700782776,2026-02-01
+History only,elapsed_s,184488.0032749176,2026-02-01
+History only,next_overdue_s,2291244.106864929,2026-02-01
+History only,stops_ahead,256904.3401374817,2026-02-01
+History only,minutes_ahead,529041.9714736938,2026-02-01
+History only,origin_progress,411150.6895570755,2026-02-01
+History only,n_stops,88493.99159526825,2026-02-01
+History only,minute_of_day,192551.3483133316,2026-02-01
+History only,weekday,49924.301193237305,2026-02-01
+History only,holiday,6211.974494934082,2026-02-01
+History only,prev_delay_s,208067.36405181885,2026-02-01
+History only,prev_gain_s,1666345.5382432938,2026-02-01
+History only,prev_age_min,48828.00713157654,2026-02-01
+History only,mode,17335.50332736969,2026-02-01
+History only,route_dir,2295860.321166992,2026-02-01
+SL + history,origin_delay_s,287255.3236646652,2026-02-01
+SL + history,delay_trend_s,256144.48891353607,2026-02-01
+SL + history,elapsed_s,206742.7171034813,2026-02-01
+SL + history,next_overdue_s,209689.70305490494,2026-02-01
+SL + history,stops_ahead,254602.38619995117,2026-02-01
+SL + history,minutes_ahead,281589.4050498009,2026-02-01
+SL + history,origin_progress,204018.91019630432,2026-02-01
+SL + history,n_stops,62475.877588272095,2026-02-01
+SL + history,minute_of_day,265819.75084781647,2026-02-01
+SL + history,weekday,97336.97633075714,2026-02-01
+SL + history,holiday,26229.81776714325,2026-02-01
+SL + history,prev_delay_s,141540.84063386917,2026-02-01
+SL + history,prev_gain_s,208530.79942274094,2026-02-01
+SL + history,prev_age_min,55250.23340892792,2026-02-01
+SL + history,mode,172119.90753936768,2026-02-01
+SL + history,route_dir,1414190.770770073,2026-02-01
+SL + history,sl_prediction_s,99800.58955717087,2026-02-01
+SL + history,sl_change_s,120689.329246521,2026-02-01
+History only,origin_delay_s,4772512.0127391815,2026-03-01
+History only,delay_trend_s,202182.03003692627,2026-03-01
+History only,elapsed_s,191484.67609596252,2026-03-01
+History only,next_overdue_s,3494664.6510076523,2026-03-01
+History only,stops_ahead,316520.8488082886,2026-03-01
+History only,minutes_ahead,679396.2167844772,2026-03-01
+History only,origin_progress,489787.32308769226,2026-03-01
+History only,n_stops,94786.0878610611,2026-03-01
+History only,minute_of_day,193404.58428287506,2026-03-01
+History only,weekday,48525.66028022766,2026-03-01
+History only,holiday,4718.494705200195,2026-03-01
+History only,prev_delay_s,261466.2772655487,2026-03-01
+History only,prev_gain_s,2179483.6817379,2026-03-01
+History only,prev_age_min,46343.68838119507,2026-03-01
+History only,mode,24912.55979347229,2026-03-01
+History only,route_dir,2995214.3335323334,2026-03-01
+SL + history,origin_delay_s,315582.0986022949,2026-03-01
+SL + history,delay_trend_s,274358.5555334091,2026-03-01
+SL + history,elapsed_s,216977.55128860474,2026-03-01
+SL + history,next_overdue_s,218111.24044847488,2026-03-01
+SL + history,stops_ahead,298983.7228345871,2026-03-01
+SL + history,minutes_ahead,358998.1596388817,2026-03-01
+SL + history,origin_progress,223262.2769165039,2026-03-01
+SL + history,n_stops,67974.5550994873,2026-03-01
+SL + history,minute_of_day,272744.8145260811,2026-03-01
+SL + history,weekday,103228.93283224106,2026-03-01
+SL + history,holiday,22318.160552978516,2026-03-01
+SL + history,prev_delay_s,159793.84461259842,2026-03-01
+SL + history,prev_gain_s,242760.40141916275,2026-03-01
+SL + history,prev_age_min,57974.460227012634,2026-03-01
+SL + history,mode,197361.38814544678,2026-03-01
+SL + history,route_dir,1694544.9250211716,2026-03-01
+SL + history,sl_prediction_s,122646.74983739853,2026-03-01
+SL + history,sl_change_s,145940.00350952148,2026-03-01
+History only,origin_delay_s,5662544.594347,2026-04-01
+History only,delay_trend_s,213641.94257354736,2026-04-01
+History only,elapsed_s,196371.52420806885,2026-04-01
+History only,next_overdue_s,4458736.176865578,2026-04-01
+History only,stops_ahead,386848.2213640213,2026-04-01
+History only,minutes_ahead,857865.4507465363,2026-04-01
+History only,origin_progress,572678.9516372681,2026-04-01
+History only,n_stops,108381.42339611053,2026-04-01
+History only,minute_of_day,199970.85382080078,2026-04-01
+History only,weekday,44288.43798542023,2026-04-01
+History only,holiday,4355.563812255859,2026-04-01
+History only,prev_delay_s,305306.603140831,2026-04-01
+History only,prev_gain_s,2799189.5263614655,2026-04-01
+History only,prev_age_min,44019.12271499634,2026-04-01
+History only,mode,31247.195419311523,2026-04-01
+History only,route_dir,3745300.4666900635,2026-04-01
+SL + history,origin_delay_s,357160.7952489853,2026-04-01
+SL + history,delay_trend_s,297638.92119789124,2026-04-01
+SL + history,elapsed_s,229051.4609556198,2026-04-01
+SL + history,next_overdue_s,236964.59336185455,2026-04-01
+SL + history,stops_ahead,318974.2887401581,2026-04-01
+SL + history,minutes_ahead,481845.696015358,2026-04-01
+SL + history,origin_progress,234654.16085243225,2026-04-01
+SL + history,n_stops,72810.00183582306,2026-04-01
+SL + history,minute_of_day,300450.62355566025,2026-04-01
+SL + history,weekday,103517.57788276672,2026-04-01
+SL + history,holiday,22518.92273235321,2026-04-01
+SL + history,prev_delay_s,170444.3404378891,2026-04-01
+SL + history,prev_gain_s,285405.52267074585,2026-04-01
+SL + history,prev_age_min,58500.10277271271,2026-04-01
+SL + history,mode,250005.5043067932,2026-04-01
+SL + history,route_dir,2015015.63011837,2026-04-01
+SL + history,sl_prediction_s,146161.83163261414,2026-04-01
+SL + history,sl_change_s,166837.7703113556,2026-04-01
+History only,origin_delay_s,6323931.682275772,2026-05-01
+History only,delay_trend_s,221781.94312286377,2026-05-01
+History only,elapsed_s,202245.75730609894,2026-05-01
+History only,next_overdue_s,5638635.159799576,2026-05-01
+History only,stops_ahead,460255.06748867035,2026-05-01
+History only,minutes_ahead,1007601.1918325424,2026-05-01
+History only,origin_progress,644172.2213659286,2026-05-01
+History only,n_stops,117861.74837589264,2026-05-01
+History only,minute_of_day,200253.77486991882,2026-05-01
+History only,weekday,47438.613770484924,2026-05-01
+History only,holiday,5278.021108627319,2026-05-01
+History only,prev_delay_s,349714.8861474991,2026-05-01
+History only,prev_gain_s,3348812.8115587234,2026-05-01
+History only,prev_age_min,44914.4293088913,2026-05-01
+History only,mode,40054.61782455444,2026-05-01
+History only,route_dir,4435333.250933647,2026-05-01
+SL + history,origin_delay_s,378072.30981731415,2026-05-01
+SL + history,delay_trend_s,308414.0070409775,2026-05-01
+SL + history,elapsed_s,242698.30186462402,2026-05-01
+SL + history,next_overdue_s,235335.47037506104,2026-05-01
+SL + history,stops_ahead,368379.16429805756,2026-05-01
+SL + history,minutes_ahead,562032.3617763519,2026-05-01
+SL + history,origin_progress,238041.99179410934,2026-05-01
+SL + history,n_stops,72504.95248317719,2026-05-01
+SL + history,minute_of_day,313442.391535759,2026-05-01
+SL + history,weekday,106427.14337396622,2026-05-01
+SL + history,holiday,19121.80943584442,2026-05-01
+SL + history,prev_delay_s,187026.57813501358,2026-05-01
+SL + history,prev_gain_s,323337.41247463226,2026-05-01
+SL + history,prev_age_min,64908.50806903839,2026-05-01
+SL + history,mode,300977.0768651962,2026-05-01
+SL + history,route_dir,2293952.836037636,2026-05-01
+SL + history,sl_prediction_s,176841.09433412552,2026-05-01
+SL + history,sl_change_s,197555.35515213013,2026-05-01
+History only,origin_delay_s,7651631.362192154,2026-06-01
+History only,delay_trend_s,229730.84898853302,2026-06-01
+History only,elapsed_s,211839.89669036865,2026-06-01
+History only,next_overdue_s,6299808.909023285,2026-06-01
+History only,stops_ahead,533577.750339508,2026-06-01
+History only,minutes_ahead,1157131.1078643799,2026-06-01
+History only,origin_progress,730591.3900146484,2026-06-01
+History only,n_stops,134653.00874519348,2026-06-01
+History only,minute_of_day,201724.38286590576,2026-06-01
+History only,weekday,47832.57473564148,2026-06-01
+History only,holiday,4653.080610275269,2026-06-01
+History only,prev_delay_s,403764.8485946655,2026-06-01
+History only,prev_gain_s,3975701.386035919,2026-06-01
+History only,prev_age_min,45748.91862869263,2026-06-01
+History only,mode,45831.38507080078,2026-06-01
+History only,route_dir,5090012.354870796,2026-06-01
+SL + history,origin_delay_s,409169.10698890686,2026-06-01
+SL + history,delay_trend_s,329692.0269021988,2026-06-01
+SL + history,elapsed_s,254850.24799060822,2026-06-01
+SL + history,next_overdue_s,254828.94491577148,2026-06-01
+SL + history,stops_ahead,424012.60194015503,2026-06-01
+SL + history,minutes_ahead,659039.0415306091,2026-06-01
+SL + history,origin_progress,239771.62483119965,2026-06-01
+SL + history,n_stops,80255.8849697113,2026-06-01
+SL + history,minute_of_day,335989.219499588,2026-06-01
+SL + history,weekday,112327.782538414,2026-06-01
+SL + history,holiday,13496.154145240784,2026-06-01
+SL + history,prev_delay_s,212608.84204101562,2026-06-01
+SL + history,prev_gain_s,369174.99555158615,2026-06-01
+SL + history,prev_age_min,67524.36002540588,2026-06-01
+SL + history,mode,346225.1998643875,2026-06-01
+SL + history,route_dir,2548626.389090538,2026-06-01
+SL + history,sl_prediction_s,187067.24563121796,2026-06-01
+SL + history,sl_change_s,209642.16290092468,2026-06-01
+History only,origin_delay_s,8280537.058702469,2026-07-01
+History only,delay_trend_s,236377.8926334381,2026-07-01
+History only,elapsed_s,220081.39210891724,2026-07-01
+History only,next_overdue_s,7538948.082017899,2026-07-01
+History only,stops_ahead,604355.4891223907,2026-07-01
+History only,minutes_ahead,1330340.325077057,2026-07-01
+History only,origin_progress,799468.4429588318,2026-07-01
+History only,n_stops,149839.95702171326,2026-07-01
+History only,minute_of_day,202549.72940444946,2026-07-01
+History only,weekday,46578.263845443726,2026-07-01
+History only,holiday,4873.654079437256,2026-07-01
+History only,prev_delay_s,463792.0394554138,2026-07-01
+History only,prev_gain_s,4607103.712467194,2026-07-01
+History only,prev_age_min,42281.70319366455,2026-07-01
+History only,mode,57226.14096069336,2026-07-01
+History only,route_dir,5636289.854179382,2026-07-01
+SL + history,origin_delay_s,432643.92707157135,2026-07-01
+SL + history,delay_trend_s,343302.3782567978,2026-07-01
+SL + history,elapsed_s,253245.61774730682,2026-07-01
+SL + history,next_overdue_s,257900.6110649109,2026-07-01
+SL + history,stops_ahead,453876.0136909485,2026-07-01
+SL + history,minutes_ahead,751388.8420753479,2026-07-01
+SL + history,origin_progress,248135.54520702362,2026-07-01
+SL + history,n_stops,75561.81040763855,2026-07-01
+SL + history,minute_of_day,350015.6068677902,2026-07-01
+SL + history,weekday,105812.69705963135,2026-07-01
+SL + history,holiday,11749.966423034668,2026-07-01
+SL + history,prev_delay_s,240544.62612819672,2026-07-01
+SL + history,prev_gain_s,422538.917509079,2026-07-01
+SL + history,prev_age_min,72502.1092004776,2026-07-01
+SL + history,mode,386613.5460472107,2026-07-01
+SL + history,route_dir,2858857.605034828,2026-07-01
+SL + history,sl_prediction_s,205115.05432796478,2026-07-01
+SL + history,sl_change_s,237503.6651096344,2026-07-01
+History only,origin_delay_s,8561720.0146389,2026-08-01
+History only,delay_trend_s,247997.67383003235,2026-08-01
+History only,elapsed_s,223793.26720428467,2026-08-01
+History only,next_overdue_s,8308178.679470062,2026-08-01
+History only,stops_ahead,650775.2731246948,2026-08-01
+History only,minutes_ahead,1425619.390083313,2026-08-01
+History only,origin_progress,817189.6810531616,2026-08-01
+History only,n_stops,151924.4215259552,2026-08-01
+History only,minute_of_day,200794.81761360168,2026-08-01
+History only,weekday,45196.37129402161,2026-08-01
+History only,holiday,5000.579792022705,2026-08-01
+History only,prev_delay_s,510404.16632270813,2026-08-01
+History only,prev_gain_s,4960010.390123367,2026-08-01
+History only,prev_age_min,45115.586753845215,2026-08-01
+History only,mode,58070.35387802124,2026-08-01
+History only,route_dir,5922040.273290634,2026-08-01
+SL + history,origin_delay_s,452731.6058959961,2026-08-01
+SL + history,delay_trend_s,347461.79332351685,2026-08-01
+SL + history,elapsed_s,260809.7297410965,2026-08-01
+SL + history,next_overdue_s,257865.50700378418,2026-08-01
+SL + history,stops_ahead,474747.6941432953,2026-08-01
+SL + history,minutes_ahead,774885.0215148926,2026-08-01
+SL + history,origin_progress,255600.23637580872,2026-08-01
+SL + history,n_stops,85613.07512569427,2026-08-01
+SL + history,minute_of_day,361649.038359642,2026-08-01
+SL + history,weekday,104131.10787773132,2026-08-01
+SL + history,holiday,11831.719191551208,2026-08-01
+SL + history,prev_delay_s,255228.9449825287,2026-08-01
+SL + history,prev_gain_s,448317.35294151306,2026-08-01
+SL + history,prev_age_min,73297.1555480957,2026-08-01
+SL + history,mode,399281.40498638153,2026-08-01
+SL + history,route_dir,2943914.770043373,2026-08-01
+SL + history,sl_prediction_s,226321.90323352814,2026-08-01
+SL + history,sl_change_s,260979.19948005676,2026-08-01
+History only,origin_delay_s,9817837.577444077,2026-09-01
+History only,delay_trend_s,255589.56656837463,2026-09-01
+History only,elapsed_s,232574.68438720703,2026-09-01
+History only,next_overdue_s,8740379.827457428,2026-09-01
+History only,stops_ahead,706485.4319667816,2026-09-01
+History only,minutes_ahead,1558866.264383316,2026-09-01
+History only,origin_progress,905788.8491039276,2026-09-01
+History only,n_stops,160715.7705192566,2026-09-01
+History only,minute_of_day,202822.8585472107,2026-09-01
+History only,weekday,44808.445819854736,2026-09-01
+History only,holiday,3704.1720123291016,2026-09-01
+History only,prev_delay_s,558739.1327419281,2026-09-01
+History only,prev_gain_s,5499407.52057457,2026-09-01
+History only,prev_age_min,43904.87438774109,2026-09-01
+History only,mode,68312.45680427551,2026-09-01
+History only,route_dir,6381769.772371292,2026-09-01
+SL + history,origin_delay_s,480040.1523256302,2026-09-01
+SL + history,delay_trend_s,345503.32999801636,2026-09-01
+SL + history,elapsed_s,264884.08382987976,2026-09-01
+SL + history,next_overdue_s,257239.48984146118,2026-09-01
+SL + history,stops_ahead,508156.1012544632,2026-09-01
+SL + history,minutes_ahead,808520.2548651695,2026-09-01
+SL + history,origin_progress,246735.65171432495,2026-09-01
+SL + history,n_stops,86645.7556591034,2026-09-01
+SL + history,minute_of_day,352984.1332759857,2026-09-01
+SL + history,weekday,112402.17277908325,2026-09-01
+SL + history,holiday,10632.367087364197,2026-09-01
+SL + history,prev_delay_s,262444.695230484,2026-09-01
+SL + history,prev_gain_s,496525.5075817108,2026-09-01
+SL + history,prev_age_min,74686.38572788239,2026-09-01
+SL + history,mode,436374.7958202362,2026-09-01
+SL + history,route_dir,3051625.7076215744,2026-09-01
+SL + history,sl_prediction_s,239522.94059753418,2026-09-01
+SL + history,sl_change_s,286007.5491580963,2026-09-01
